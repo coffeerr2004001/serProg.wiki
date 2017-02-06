@@ -19,6 +19,54 @@ esp芯片,需要进入loader模式才能烧写,
     COM15: USB Serial Port (COM15) [USB VID:PID=0403:6010 SER=7]
     Enter com number
 
+此时用户输入(仅做示例,不区别大小写)
+    com10
+
+step2, 校验本地文件,下载固件
+
+    Start check local bin files ...
+    local files check error.
+    start to download file from cloud
+    
+    
+    get file: boot_v1.6.bin 
+    {u'url': u'http://a.vvlogic.com/boot_v1.6.bin', u'add': u'0x0', u'sha1': u'3160a34d245dbb77cbfc1ff0e86db3dbb89b91dd',                 u'filename': u'boot_v1.6.bin'}
+    downloading file : http://a.vvlogic.com/boot_v1.6.bin ...
+    download done
+    file sha1 check pass
+
+
+    get file: esp_init_data_default.bin 
+    {u'url': u'http://a.vvlogic.com/esp_init_data_default.bin', u'add': u'0xfc000', u'sha1': u'cf4d04ec6ebceefe5210b06464f0522f2f44d7c0', u'filename': u'esp_init_data_default.bin'}
+    downloading file : http://a.vvlogic.com/esp_init_data_default.bin ...
+    download done
+    file sha1 check pass
+    
+    
+    get file: blank.bin 
+    {u'url': u'http://a.vvlogic.com/blank.bin', u'add': u'0xfe000', u'sha1': u'e0c66649d1434eca3435033a32634cb90cef0f31', u'filename': u'blank.bin'}
+    downloading file : http://a.vvlogic.com/blank.bin ...
+    download done
+    file sha1 check pass
+
+
+    config.json open error.
+    get file: config.json 
+    {u'url': u'http://a.vvlogic.com/config.json', u'add': u'0x6f000', u'sha1': u'', u'filename': u'config.json'}
+    downloading file : http://a.vvlogic.com/config.json ...
+    download done
+    file sha1 check skip
+
+
+    get file: user1.1024.new.2.bin 
+    {u'url': u'http://a.vvlogic.com/user1.1024.new.2.bin', u'add': u'0x1000', u'sha1': u'e4efbe6ce3ca867c7cb73aeca14607aaefc38dbf', u'filename': u'user1.1024.new.2.bin'}
+    downloading file : http://a.vvlogic.com/user1.1024.new.2.bin ...
+    download done
+    file sha1 check pass
+    Update config file?(y/n)
+
+
+
 
 
 
