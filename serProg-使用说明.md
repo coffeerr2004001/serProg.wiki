@@ -91,23 +91,23 @@ step3, 生成配置文件,config.json.
 其中demoap和demopass就是路由器的用户名和密码.
 
 mqtt服务器的配置
-`
-mqtt server config: 
-1 for eclipse iot broker(iot.eclipse.org:1883)(default).
-2 for vvloigc debug broker(f.vvlogic.com:9001,vv@vv) .
-3 for user specific.
-`
+
+    mqtt server config: 
+    1 for eclipse iot broker(iot.eclipse.org:1883)(default).
+    2 for vvloigc debug broker(f.vvlogic.com:9001,vv@vv) .
+    3 for user specific.
+
 当选择3时,需要制定mqtt服务器.
-`
-Enter mqtt server name:
-f.vvlogic.com
-Enter mqtt server port(default 1883):
-9001
-Enter mqtt username (default null):
-vv
-Enter mqtt password:
-vv
-`
+
+    Enter mqtt server name:
+    f.vvlogic.com
+    Enter mqtt server port(default 1883):
+    9001
+    Enter mqtt username (default null):
+    vv
+    Enter mqtt password:
+    vv
+
 
 
 
