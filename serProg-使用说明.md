@@ -76,6 +76,7 @@ step3, 生成配置文件,config.json.
     Update config file?(y/n)
 
 这部分对用户来说是可选的,用户可以直接编辑文件 config.json (选择n), 也可以使用向导生成(选择y).
+这配置的意义见[配置文件说明](https://github.com/coffeerr2004001/serT/wiki/serT-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E8%AF%B4%E6%98%8E)
 当选择y后,用户需要确认以下配置:
 
     Wifi config mode: 
@@ -118,7 +119,15 @@ mqtt服务器的配置
     Data topic: 
     datadata
 
-datatopic 是用户
+step4, 使用esptool烧写:
+    Updated local config.json file
+    start write boot_v1.6.bin to 0x0
+    esptool.py v1.3
+    Connecting....
+    Running Cesanta flasher stub...
+    .......................
+注意esptool有一定概率烧写失败, 注意重新开始.
+
 
 
 
