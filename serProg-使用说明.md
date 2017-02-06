@@ -65,7 +65,13 @@ step2, 校验本地文件,下载固件
     file sha1 check pass
     Update config file?(y/n)
 
+程序会检查本地文件(包含固件和配置文件), 如果检查不通过,或者缺失,或者版本号不匹配,则从云端下载这些文件.
+如果检查通过,则打印以下信息:
 
+    Start check local bin files ...
+    all files check ok with version :  1
+
+step3, 生成配置文件,config.json
 
 
 
