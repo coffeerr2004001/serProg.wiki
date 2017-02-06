@@ -71,7 +71,17 @@ step2, 校验本地文件,下载固件
     Start check local bin files ...
     all files check ok with version :  1
 
-step3, 生成配置文件,config.json
+step3, 生成配置文件,config.json.
+
+    Update config file?(y/n)
+
+这部分对用户来说是可选的,用户可以直接编辑文件 config.json (选择n), 也可以使用向导生成(选择y).
+当选择y后,用户需要确认以下配置:
+
+    Wifi config mode: 
+    1 for Airkiss or smartConfig(default).
+    2 for Fixed in config file.
+用户可以输入1,2,或者直接回车默认.
 
 
 
