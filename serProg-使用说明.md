@@ -117,16 +117,19 @@ mqtt服务器的配置
     3 for 74880
 
 设置datatopic:
+
     Data topic: 
     datadata
 
 step4, 使用esptool烧写:
+
     Updated local config.json file
     start write boot_v1.6.bin to 0x0
     esptool.py v1.3
     Connecting....
     Running Cesanta flasher stub...
     .......................
+
 注意esptool有一定概率烧写失败, 注意重新开始.
 
 
