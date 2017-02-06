@@ -9,8 +9,7 @@ esp芯片,需要进入loader模式才能烧写,
 对与serT板而言,需要按下按键,复位(或者加电), 使esp芯片进入loader烧写模式.
 对于modemcu等板子,连接了DTR,RTS信号用于模拟按键过程, 这个步骤可以省略.
 
-`
-Available com port:
+`Available com port:
 ----
 COM10: USB-SERIAL CH340 (COM10) [USB VID:PID=1A86:7523 SER=7 LOCATION=1-4.1.4]
 COM14: USB Serial Port (COM14) [USB VID:PID=0403:6010 SER=7]
