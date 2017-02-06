@@ -109,7 +109,8 @@ mqtt服务器的配置
     Enter mqtt password:
     vv
 
-设置波特率
+设置波特率:
+
     Select baudrate: 
     1 for 115200(default)
     2 for 9600
