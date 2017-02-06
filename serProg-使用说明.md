@@ -81,7 +81,33 @@ step3, 生成配置文件,config.json.
     Wifi config mode: 
     1 for Airkiss or smartConfig(default).
     2 for Fixed in config file.
-用户可以输入1,2,或者直接回车默认.
+用户可以输入1,2,或者直接回车默认, 下同.
+
+当用户选择2时, 需要进行以下配置:
+    Enter ap ssid:
+    demoap
+    Enter ap password:
+    demopass
+其中demoap和demopass就是路由器的用户名和密码.
+
+mqtt服务器的配置
+`
+mqtt server config: 
+1 for eclipse iot broker(iot.eclipse.org:1883)(default).
+2 for vvloigc debug broker(f.vvlogic.com:9001,vv@vv) .
+3 for user specific.
+`
+当选择3时,需要制定mqtt服务器.
+`
+Enter mqtt server name:
+f.vvlogic.com
+Enter mqtt server port(default 1883):
+9001
+Enter mqtt username (default null):
+vv
+Enter mqtt password:
+vv
+`
 
 
 
